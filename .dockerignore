@@ -1,0 +1,10 @@
+node_modules
+dist
+dist-server
+server/data
+.git
+.env
+*.local
+.DS_Store
+agent-transcripts
+**/*.md

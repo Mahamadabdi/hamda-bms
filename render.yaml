@@ -1,0 +1,16 @@
+# Render Blueprint — New > Blueprint, or connect this repo as a Docker Web Service.
+# Free web services lose the local disk on restart/spin-down. For real shop data,
+# add a Render Postgres database and set DATABASE_URL.
+services:
+  - type: web
+    name: hamda-bms
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: NODE_ENV
+        value: production
+      - key: DATA_DIR
+        value: /data
